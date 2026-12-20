@@ -156,6 +156,6 @@ City coordinates are fetched from Nominatim, and place suggestions are fetched f
   </tr>
   <tr>
     <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-12-25-53_f73b71075b1de7323614b647fe394240.jpg" alt="Itinerary with saved stops" width="220" /><br /><sub>Trip timeline after adding itinerary stops.</sub></td>
-    <td></td>
+   
   </tr>
 </table>
