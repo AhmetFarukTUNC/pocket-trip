@@ -132,8 +132,10 @@ City coordinates are fetched from Nominatim, and place suggestions are fetched f
 
 <table>
   <tr>
-    <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-09-18-03_f73b71075b1de7323614b647fe394240.jpg" alt="City map before adding itinerary stops" width="220" /><br /><sub>City map when no stops have coordinates yet.</sub></td>
-    <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-09-29-21_f73b71075b1de7323614b647fe394240.jpg" alt="Place suggestions loading" width="220" /><br /><sub>Searching OpenStreetMap for nearby places.</sub></td>
+    
+   <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-09-29-21_f73b71075b1de7323614b647fe394240.jpg" alt="Place suggestions loading" width="220" /><br /><sub>Searching OpenStreetMap for nearby places.</sub></td>
+    
+  <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-09-18-03_f73b71075b1de7323614b647fe394240.jpg" alt="City map before adding itinerary stops" width="220" /><br /><sub>City map when no stops have coordinates yet.</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-09-34-59_f73b71075b1de7323614b647fe394240.jpg" alt="Place suggestions list" width="220" /><br /><sub>Suggested attractions with an option to add them.</sub></td>
