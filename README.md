@@ -86,8 +86,7 @@ City coordinates are fetched from Nominatim, and place suggestions are fetched f
 <table>
   <tr>
     <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-01-39-09_f73b71075b1de7323614b647fe394240.jpg" alt="Create account screen" width="220" /><br /><sub>Create an account with a username, email, and password.</sub></td>
-    <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-02-31-21_f73b71075b1de7323614b647fe394240.jpg" alt="Android USB options shown over the app" width="220" /><br /><sub>Android USB options appeared while testing the sign-up screen.</sub></td>
-  </tr>
+   
   <tr>
     <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-02-34-21_f73b71075b1de7323614b647fe394240.jpg" alt="Sign-in screen" width="220" /><br /><sub>Sign in to sync trips with the account.</sub></td>
     <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-04-48-81_f73b71075b1de7323614b647fe394240.jpg" alt="Empty home screen in English" width="220" /><br /><sub>Empty home screen with the English interface.</sub></td>
