@@ -101,8 +101,9 @@ City coordinates are fetched from Nominatim, and place suggestions are fetched f
 
 <table>
   <tr>
-    <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-06-29-13_f73b71075b1de7323614b647fe394240.jpg" alt="Trip date picker" width="220" /><br /><sub>Select travel dates for a new trip.</sub></td>
     <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-06-42-09_f73b71075b1de7323614b647fe394240.jpg" alt="New trip form" width="220" /><br /><sub>Enter the destination and trip dates.</sub></td>
+    <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-06-29-13_f73b71075b1de7323614b647fe394240.jpg" alt="Trip date picker" width="220" /><br /><sub>Select travel dates for a new trip.</sub></td>
+    
   </tr>
   <tr>
     <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-06-53-55_f73b71075b1de7323614b647fe394240.jpg" alt="Trip card on the home screen" width="220" /><br /><sub>A newly created trip on the home screen.</sub></td>
