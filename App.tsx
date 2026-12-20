@@ -63,7 +63,15 @@ const translations = {
     trips: "Yolculukların",
     tripCount: "gezi",
     newTrip: "Yeni gezi",
+    tripsLoadFailed: "Geziler yüklenemedi",
     loadingTrips: "Geziler yükleniyor...",
+    firstTripTitle: "İlk gezini oluşturmaya hazır mısın?",
+    firstTripCopy: "Yeni gezi ekle ve seyahat tarihlerini kaydet.",
+    emptyPlanTitle: "Planın hazır olduğunda burada",
+    emptyPlanCopy: "Gezindeki durakları ve günlük programını burada görebilirsin.",
+    tipTitle: "Küçük bir hatırlatma",
+    tipCopy: "Planında biraz boşluk bırak. En güzel keşifler bazen plansız olanlar!",
+    footer: "GÜZEL YOLCULUKLAR ✦",
     tripPlan: "GEZİ PROGRAMI",
     dailyPlan: "Günlük plan",
     findPlaces: "✦ Öneri bul",
@@ -132,7 +140,15 @@ const translations = {
     trips: "Your trips",
     tripCount: "trips",
     newTrip: "New trip",
+    tripsLoadFailed: "Could not load trips",
     loadingTrips: "Loading trips...",
+    firstTripTitle: "Ready to create your first trip?",
+    firstTripCopy: "Add a new trip and save your travel dates.",
+    emptyPlanTitle: "Your plan will appear here",
+    emptyPlanCopy: "See your trip stops and daily itinerary here.",
+    tipTitle: "A little reminder",
+    tipCopy: "Leave some room in your plan. The best discoveries are sometimes unplanned!",
+    footer: "HAPPY TRAVELS ✦",
     tripPlan: "TRIP PLAN",
     dailyPlan: "Daily plan",
     findPlaces: "✦ Find places",
@@ -1462,7 +1478,7 @@ export default function App() {
         )}
         {loadError && (
           <View style={styles.errorMessage}>
-            <Text style={styles.errorTitle}>Geziler veritabanından yüklenemedi</Text>
+            <Text style={styles.errorTitle}>{t("tripsLoadFailed")}</Text>
             <Text style={styles.errorCopy}>{loadError}</Text>
           </View>
         )}
@@ -1550,12 +1566,10 @@ export default function App() {
           <View style={styles.emptyPlan}>
             <Text style={styles.emptyEmoji}>🗺️</Text>
             <Text style={styles.emptyTitle}>
-              {activeTrip ? "Planın hazır olduğunda burada" : "İlk gezini oluşturmaya hazır mısın?"}
+              {activeTrip ? t("emptyPlanTitle") : t("firstTripTitle")}
             </Text>
             <Text style={styles.emptyCopy}>
-              {activeTrip
-                ? "Gezindeki durakları ve günlük programını burada görebilirsin."
-                : "Yeni gezi ekle ve seyahat tarihlerini kaydet."}
+              {activeTrip ? t("emptyPlanCopy") : t("firstTripCopy")}
             </Text>
           </View>
         ) : null}
@@ -1563,11 +1577,11 @@ export default function App() {
         <View style={styles.tipCard}>
           <Text style={styles.tipIcon}>✦</Text>
           <View style={styles.tipCopy}>
-            <Text style={styles.tipTitle}>Küçük bir hatırlatma</Text>
-            <Text style={styles.tipText}>Planında biraz boşluk bırak. En güzel keşifler bazen plansız olanlar!</Text>
+            <Text style={styles.tipTitle}>{t("tipTitle")}</Text>
+            <Text style={styles.tipText}>{t("tipCopy")}</Text>
           </View>
         </View>
-        <Text style={styles.footer}>GÜZEL YOLCULUKLAR ✦</Text>
+        <Text style={styles.footer}>{t("footer")}</Text>
           </>
         )}
       </ScrollView>
