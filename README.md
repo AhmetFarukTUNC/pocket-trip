@@ -107,7 +107,7 @@ City coordinates are fetched from Nominatim, and place suggestions are fetched f
   </tr>
   <tr>
     <td align="center"><img src="İMAGES/Screenshot_2026-12-20-23-06-53-55_f73b71075b1de7323614b647fe394240.jpg" alt="Trip card on the home screen" width="220" /><br /><sub>A newly created trip on the home screen.</sub></td>
-    <td></td>
+    
   </tr>
 </table>
 
